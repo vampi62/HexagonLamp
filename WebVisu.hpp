@@ -11,7 +11,6 @@
 #include <SPI.h>
 #if defined(ESP32)
 #include <WiFi.h>
-#include <vector>
 #elif defined(ESP8266)
 #include <ESP8266WiFi.h>
 #elif defined(ARDUINO_ARCH_SAMD)
@@ -19,7 +18,7 @@
 #else
   #error "board not supported"
 #endif
-
+#include <vector>
 
 struct rgbColor
 {
